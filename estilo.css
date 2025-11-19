@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Poly:ital@0;1&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+#plano_de_fundo{
+background-color: white;
+font-family: "Poppins", sans-serif;
+}
+
+#Titulo_principal{
+    text-align: center;
+    font-size: 18px;
+    margin-top: 50px;
+}
+
+
+#Turismo{
+    font-size: 15px;
+    text-align: center;
+    border: 2px solid black;
+    padding: 20px;
+    width: 190px;
+    height: 60px;
+    margin: 0 auto;
+    margin-bottom: 20px;
+}
+
+#Mapa{
+    font-size: 15px;
+    text-align: center;
+    border: 2px solid black;
+    padding: 20px;
+    width: 190px;
+    height: 60px;
+    margin: 0 auto;
+    margin-bottom: 20px;
+}
+
+
+#Transporte_publico{
+    font-size: 15px;
+    text-align: center;
+    border: 2px solid black;
+    padding: 20px;
+    margin-top: 900px;
+    width: 190px;
+    height: 60px;
+    margin: 0 auto;
+    margin-bottom: 20px;
+}
